@@ -42,6 +42,8 @@ a:hover{text-decoration:underline}
 .btn.solid:hover{background:var(--brickdark);border-color:var(--brickdark);color:#fff}
 .centerpage .btn{color:var(--green)}
 .centerpage .btn:hover{color:var(--brickdark)}
+section:not(.sec-green):not(.hero) .btn{color:var(--green)}
+section:not(.sec-green):not(.hero) .btn:hover{color:var(--brickdark)}
 
 /* sections */
 section{padding:52px 0}
