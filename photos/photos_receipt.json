@@ -1,0 +1,62 @@
+{
+ "slug": "main-chapter-hubbard-oh",
+ "biz": "The Main Chapter",
+ "detail_name": "The Main Chapter, LLC",
+ "matched_name": "The Main Chapter",
+ "matched_addr": "LLC, 6 W Liberty St, Hubbard, OH 44425",
+ "fid": "0x8833e97e0e363097:0x53810330a2db0d6e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-14T17:51:28-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ4S6i8QA4qDK7JbTllOouPLdDnG-YSaQ0sdNPCrx_-02PY7YwULtNE3XmSxUmpFKxZO4YP2aydbbnKN1liTANwBusQCZyW2qpA6EHzuj2TEu_Z4gEZreHWxRfJ8Bir1fwb8UDbsf1cFME=w900-h675-p-k-no",
+   "bytes": 211748,
+   "w": 900,
+   "h": 675,
+   "sha256": "313ae90a8a9592c0"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxN8Wh3eVSFBfjFiS-uYaK2z3jeVpSP-YabNwshhZAKaOkaUMYMs9Uh_2YEoBkhOcd12mmXbumHxbRVvfd14KzWYD03P3z71DjEf6FjYo_h6jSHH46bC5_ctvowvVWvWzrP-2w9Q_dE_M=w900-h675-p-k-no",
+   "bytes": 242702,
+   "w": 900,
+   "h": 675,
+   "sha256": "0e227319b1e771c2"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCGi1K8D7vgt8TWVvAY5BgLUqVfZMEUfpPFf0BXQ6vEJth1yVs2JBTXB7a7ww70HVLWf9GSprGUfo9UF2ebosFfkkyAL5JS8N43QOM1BJeN7bgbo4-l0JN1zlThhuWWCkM5hCzBV8hyg0=w900-h675-p-k-no",
+   "bytes": 203693,
+   "w": 900,
+   "h": 675,
+   "sha256": "4324bb678b108cf2"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3iB5-WyQxnMg8zAouQ88OAgjBoTu77LNszDvlEJm7Yn2GtRWE5_nwBBqWnxsL3JYjWX_JvzP_j86xDyTGKVeA8rrqdH7S6pjbwPKJpV9bbx6fAqch5WCpFQn5QXGJ9oGtXwIcsFqO8t8l=w900-h675-p-k-no",
+   "bytes": 205198,
+   "w": 900,
+   "h": 675,
+   "sha256": "b16f7749a515b442"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdH5tNhJRECW-2yUhOW8gIIWu_qoqS58hreeN4V5NDM1n2SpmZ-HFvrNe6TJo_B3tPOY4e_-au_gNAkow0By-LGdD4IRPnYKpSiF3xN_Hv11Pjh07F8kfXSNRDB3j_E_lG8s_muTHtsckH1=w900-h675-p-k-no",
+   "bytes": 177406,
+   "w": 900,
+   "h": 675,
+   "sha256": "620d72ae0620bab9"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6eiZNwGpMjjqU5kEvLBsuntIdYpkZpGmHYVeO0SfmC9F-1SztJnBr3qLqkWZojsdLP_PPUS8-t_Us0z2L4Z3OmWMP57bDiov91NZlxndEtldPHq2GCWNBAbt5BGSSAC--31SaRG2WYJQ=w900-h675-p-k-no",
+   "bytes": 191203,
+   "w": 900,
+   "h": 675,
+   "sha256": "20b784fa7b23d649"
+  }
+ ],
+ "photos_available_on_listing": 9
+}

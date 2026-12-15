@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://main-chapter-hubbard-oh-demo.up.railway.app/sitemap.xml

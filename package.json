@@ -1,0 +1,9 @@
+{
+  "name": "main-chapter-hubbard-oh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Main Chapter — new & used bookstore, 6 W Liberty St, Hubbard OH 44425 (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}
