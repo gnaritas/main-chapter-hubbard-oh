@@ -40,6 +40,8 @@ a:hover{text-decoration:underline}
 .btn:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
 .btn.solid{background:var(--brick);border-color:var(--brick);color:#fff}
 .btn.solid:hover{background:var(--brickdark);border-color:var(--brickdark);color:#fff}
+.centerpage .btn{color:var(--green)}
+.centerpage .btn:hover{color:var(--brickdark)}
 
 /* sections */
 section{padding:52px 0}
